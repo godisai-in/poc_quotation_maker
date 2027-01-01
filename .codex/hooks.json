@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "node hooks/check-before-stop.js", "timeout": 60 }] }
+    ]
+  }
+}

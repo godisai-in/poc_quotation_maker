@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quotation Maker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Quotation Maker</h1>
+  </header>
+  <main>
+    <p class="note">Practice app. Use made-up names and numbers only.</p>
+    <p id="message" role="status"></p>
+    <section class="no-print">
+      <h2>Settings</h2>
+      <form id="settings-form">
+        <label>Customer <input id="customer"></label>
+        <label>Discount in % <input id="discount" type="number" step="0.01"></label>
+        <label>Tax in % <input id="tax" type="number" step="0.01"></label>
+      </form>
+      <h2>New item</h2>
+      <form id="item-form">
+        <label>What <input name="what" required></label>
+        <label>Quantity <input name="quantity" type="number" value="1" required></label>
+        <label>Price of one in rupees <input name="price" inputmode="decimal" required></label>
+        <button>Add item</button>
+      </form>
+    </section>
+    <section>
+      <h2>Quotation</h2>
+      <p id="head"></p>
+      <ul id="items"></ul>
+      <table><tbody id="totals"></tbody></table>
+      <button id="print" class="no-print" type="button">Print or save as PDF</button>
+    </section>
+  </main>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/quote.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
